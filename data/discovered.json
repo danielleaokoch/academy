@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T07:57:40.804582+00:00",
+  "generatedAt": "2026-12-04T19:01:52.218519+00:00",
   "method": "official_youtube_channel_atom_feeds_and_microsoft_learn_catalog_api",
   "coverage": "YouTube recent uploads when accessible; Microsoft Learn modules and learning paths; metadata only",
   "readyForPaidUse": false,
@@ -11,7 +11,7 @@
     },
     {
       "provider": "freeCodeCamp.org",
-      "items": 2
+      "items": 4
     },
     {
       "provider": "UNIVESP TV",
@@ -40,7 +40,7 @@
         "financas",
         "dados"
       ],
-      "score": 76.16006908902773,
+      "score": 76.33869339612524,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -58,7 +58,7 @@
         "dados",
         "programacao"
       ],
-      "score": 65.36475435932401,
+      "score": 65.35940203775596,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -76,7 +76,7 @@
         "estrategia",
         "financas"
       ],
-      "score": 65.08039714679407,
+      "score": 65.09670259337834,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -95,7 +95,7 @@
         "dados",
         "ia"
       ],
-      "score": 64.02752845587398,
+      "score": 64.16173723118025,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -114,7 +114,7 @@
         "financas",
         "dados"
       ],
-      "score": 62.85161751746692,
+      "score": 62.93210823461989,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -133,7 +133,7 @@
         "dados",
         "programacao"
       ],
-      "score": 62.308866377656216,
+      "score": 62.3309100101272,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -151,7 +151,7 @@
         "financas",
         "dados"
       ],
-      "score": 61.74738854202269,
+      "score": 61.85992021989419,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -168,7 +168,7 @@
       "skills": [
         "dados"
       ],
-      "score": 55.532532351564825,
+      "score": 55.55559373462809,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -185,7 +185,7 @@
       "skills": [
         "dados"
       ],
-      "score": 55.29442248752977,
+      "score": 55.39207972015309,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -203,7 +203,7 @@
         "dados",
         "programacao"
       ],
-      "score": 53.84690614173195,
+      "score": 53.81667357579545,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -220,7 +220,7 @@
       "skills": [
         "dados"
       ],
-      "score": 53.39376455232379,
+      "score": 53.43988889744686,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -239,7 +239,7 @@
         "dados",
         "programacao"
       ],
-      "score": 52.549488476668856,
+      "score": 52.500111127626056,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -251,13 +251,13 @@
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-11-04T16:45:00+00:00",
-      "durationMinutes": 329,
+      "published": "2026-12-04T04:27:00+00:00",
+      "durationMinutes": 337,
       "skills": [
         "dados",
         "ia"
       ],
-      "score": 52.16859249809176,
+      "score": 52.178752668697555,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -275,7 +275,7 @@
         "financas",
         "dados"
       ],
-      "score": 51.92442720065977,
+      "score": 52.03541659449157,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -293,7 +293,7 @@
         "financas",
         "dados"
       ],
-      "score": 51.87510449507033,
+      "score": 51.78023579067646,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -310,7 +310,7 @@
       "skills": [
         "ia"
       ],
-      "score": 51.65478160354421,
+      "score": 51.59783499459987,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -328,25 +328,7 @@
         "estrategia",
         "financas"
       ],
-      "score": 51.47329518153588,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-dynamics.configure-powerbi-excel-dynamics-365-business-central",
-      "title": "Configurar o Business Central para Excel e Power BI",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/configure-powerbi-excel-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-11-23T12:50:00+00:00",
-      "durationMinutes": 68,
-      "skills": [
-        "estrategia",
-        "dados"
-      ],
-      "score": 51.19593310509667,
+      "score": 51.45722853250408,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -364,7 +346,25 @@
         "estrategia",
         "financas"
       ],
-      "score": 51.132161540255744,
+      "score": 51.130381370097645,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-dynamics.configure-powerbi-excel-dynamics-365-business-central",
+      "title": "Configurar o Business Central para Excel e Power BI",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/configure-powerbi-excel-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-11-23T12:50:00+00:00",
+      "durationMinutes": 68,
+      "skills": [
+        "estrategia",
+        "dados"
+      ],
+      "score": 51.12839227330599,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -381,26 +381,7 @@
       "skills": [
         "programacao"
       ],
-      "score": 51.083725695726415,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.process-financial-operations-business-central",
-      "title": "Processar operações financeiras no Business Central",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/process-financial-operations-business-central/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-29T16:43:00+00:00",
-      "durationMinutes": 460,
-      "skills": [
-        "estrategia",
-        "financas",
-        "dados"
-      ],
-      "score": 50.97232534244567,
+      "score": 51.1273001510302,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -419,7 +400,26 @@
         "financas",
         "dados"
       ],
-      "score": 50.94245046500666,
+      "score": 51.054673197628624,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.process-financial-operations-business-central",
+      "title": "Processar operações financeiras no Business Central",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/process-financial-operations-business-central/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-29T16:43:00+00:00",
+      "durationMinutes": 460,
+      "skills": [
+        "estrategia",
+        "financas",
+        "dados"
+      ],
+      "score": 50.96154590496921,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -437,7 +437,7 @@
         "estrategia",
         "ia"
       ],
-      "score": 50.725226151652876,
+      "score": 50.754900163548776,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -455,7 +455,7 @@
         "financas",
         "dados"
       ],
-      "score": 50.47745621638892,
+      "score": 50.52260905786666,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -472,7 +472,7 @@
       "skills": [
         "programacao"
       ],
-      "score": 50.276955713942165,
+      "score": 50.41227722775181,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -490,7 +490,7 @@
         "financas",
         "dados"
       ],
-      "score": 50.20236354845397,
+      "score": 50.17777526030493,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -508,7 +508,7 @@
         "estrategia",
         "financas"
       ],
-      "score": 50.148647256783335,
+      "score": 50.14679012491813,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -527,7 +527,7 @@
         "financas",
         "dados"
       ],
-      "score": 50.1349239967349,
+      "score": 50.07650850965487,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -544,7 +544,7 @@
       "skills": [
         "financas"
       ],
-      "score": 49.85175297586027,
+      "score": 49.876348872001394,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -562,7 +562,7 @@
         "estrategia",
         "financas"
       ],
-      "score": 49.84470068270259,
+      "score": 49.86837626425095,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -580,7 +580,7 @@
         "estrategia",
         "dados"
       ],
-      "score": 49.80442731708696,
+      "score": 49.83501248379155,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -598,7 +598,25 @@
         "estrategia",
         "dados"
       ],
-      "score": 49.735330626679286,
+      "score": 49.751588122650375,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-dynamics.budgets-exchange-rates-dynamics-365-business-central",
+      "title": "Criar orçamentos no Dynamics 365 Business Central",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/budgets-exchange-rates-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:07:00+00:00",
+      "durationMinutes": 50,
+      "skills": [
+        "estrategia",
+        "financas"
+      ],
+      "score": 49.745669633339155,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -617,25 +635,7 @@
         "financas",
         "dados"
       ],
-      "score": 49.71445896562534,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-dynamics.budgets-exchange-rates-dynamics-365-business-central",
-      "title": "Criar orçamentos no Dynamics 365 Business Central",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/budgets-exchange-rates-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:07:00+00:00",
-      "durationMinutes": 50,
-      "skills": [
-        "estrategia",
-        "financas"
-      ],
-      "score": 49.679653004222914,
+      "score": 49.71975823812413,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -653,7 +653,7 @@
         "estrategia",
         "financas"
       ],
-      "score": 49.43928482879323,
+      "score": 49.45787511774748,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -670,7 +670,7 @@
       "skills": [
         "programacao"
       ],
-      "score": 49.404464642758086,
+      "score": 49.43899010388896,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -688,7 +688,7 @@
         "estrategia",
         "dados"
       ],
-      "score": 49.36928586341975,
+      "score": 49.27948594834907,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -705,7 +705,7 @@
       "skills": [
         "financas"
       ],
-      "score": 48.32801414438087,
+      "score": 48.32460181967458,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -723,7 +723,7 @@
         "estrategia",
         "dados"
       ],
-      "score": 48.15426288798941,
+      "score": 47.9105395452155,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -740,7 +740,7 @@
       "skills": [
         "dados"
       ],
-      "score": 47.754761353543515,
+      "score": 47.759256570870846,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -757,24 +757,7 @@
       "skills": [
         "estrategia"
       ],
-      "score": 47.471338942943994,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.introduction-finance-dynamics-365",
-      "title": "Introdução às finanças no Dynamics 365",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/introduction-finance-dynamics-365/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-11-22T16:36:00+00:00",
-      "durationMinutes": 796,
-      "skills": [
-        "financas"
-      ],
-      "score": 47.44493551617647,
+      "score": 47.58451230256176,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -791,7 +774,24 @@
       "skills": [
         "financas"
       ],
-      "score": 47.29337139676491,
+      "score": 47.48257949706367,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.introduction-finance-dynamics-365",
+      "title": "Introdução às finanças no Dynamics 365",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/introduction-finance-dynamics-365/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-11-22T16:36:00+00:00",
+      "durationMinutes": 796,
+      "skills": [
+        "financas"
+      ],
+      "score": 47.4764824581414,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -809,7 +809,7 @@
         "estrategia",
         "dados"
       ],
-      "score": 46.498903827715374,
+      "score": 46.73565458606788,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -827,7 +827,7 @@
         "financas",
         "dados"
       ],
-      "score": 45.96053842936368,
+      "score": 46.001854920812534,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -844,7 +844,7 @@
       "skills": [
         "financas"
       ],
-      "score": 45.88456716609034,
+      "score": 45.78177444565152,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -861,7 +861,7 @@
       "skills": [
         "financas"
       ],
-      "score": 45.60911730133498,
+      "score": 45.589675503696505,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -878,7 +878,7 @@
       "skills": [
         "dados"
       ],
-      "score": 42.944965476685354,
+      "score": 42.94714353070606,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -896,7 +896,7 @@
         "dados",
         "programacao"
       ],
-      "score": 42.33474423254725,
+      "score": 42.2784470874499,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -946,24 +946,7 @@
       "skills": [
         "dados"
       ],
-      "score": 41.696966674077906,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.empower-workforce-copilot-finance",
-      "title": "Capacite sua força de trabalho com o Microsoft Copilot: Finanças",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/empower-workforce-copilot-finance/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-26T17:37:00+00:00",
-      "durationMinutes": 273,
-      "skills": [
-        "financas"
-      ],
-      "score": 41.04780925798096,
+      "score": 41.72335266119151,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -980,7 +963,7 @@
       "skills": [
         "dados"
       ],
-      "score": 41.01668936646092,
+      "score": 41.04275466223154,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -997,24 +980,24 @@
       "skills": [
         "dados"
       ],
-      "score": 40.939124131545526,
+      "score": 40.93795793730495,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
-      "id": "mslearn:learn-bizapps.get-data",
-      "title": "Obter dados no Power BI",
+      "id": "mslearn:learn.wwl.empower-workforce-copilot-finance",
+      "title": "Capacite sua força de trabalho com o Microsoft Copilot: Finanças",
       "provider": "Microsoft Learn",
       "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/get-data/?WT.mc_id=api_CatalogApi",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/empower-workforce-copilot-finance/?WT.mc_id=api_CatalogApi",
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-10-27T21:30:00+00:00",
-      "durationMinutes": 106,
+      "published": "2026-10-26T17:37:00+00:00",
+      "durationMinutes": 273,
       "skills": [
-        "dados"
+        "financas"
       ],
-      "score": 40.8443449369304,
+      "score": 40.91839251629542,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1031,7 +1014,24 @@
       "skills": [
         "dados"
       ],
-      "score": 40.77979351080077,
+      "score": 40.86716693380667,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-bizapps.get-data",
+      "title": "Obter dados no Power BI",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/get-data/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:30:00+00:00",
+      "durationMinutes": 106,
+      "skills": [
+        "dados"
+      ],
+      "score": 40.84573021154724,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1049,7 +1049,7 @@
         "financas",
         "marketing"
       ],
-      "score": 40.771340352154496,
+      "score": 40.712499401972345,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1066,7 +1066,7 @@
       "skills": [
         "dados"
       ],
-      "score": 40.68073743939075,
+      "score": 40.68512087258087,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1083,7 +1083,7 @@
       "skills": [
         "dados"
       ],
-      "score": 40.54176589756291,
+      "score": 40.581866242393225,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1100,7 +1100,7 @@
       "skills": [
         "dados"
       ],
-      "score": 40.45514100309883,
+      "score": 40.48075336934525,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1117,7 +1117,7 @@
       "skills": [
         "estrategia"
       ],
-      "score": 40.33847983724792,
+      "score": 40.4236066324078,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1134,7 +1134,7 @@
       "skills": [
         "dados"
       ],
-      "score": 40.29652183909017,
+      "score": 40.3238716322601,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1151,7 +1151,7 @@
       "skills": [
         "dados"
       ],
-      "score": 40.2049474209799,
+      "score": 40.241945871382214,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1168,7 +1168,7 @@
       "skills": [
         "dados"
       ],
-      "score": 40.147599228882974,
+      "score": 40.12197899576617,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1185,75 +1185,7 @@
       "skills": [
         "dados"
       ],
-      "score": 40.137201261341595,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.philanthropies.get-started-with-copilot",
-      "title": "Introdução ao Microsoft Copilot",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/get-started-with-copilot/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-29T01:45:00+00:00",
-      "durationMinutes": 31,
-      "skills": [
-        "estrategia"
-      ],
-      "score": 39.8975111825998,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-bizapps.perform-analytics-power-bi",
-      "title": "Realizar análise no Power BI",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/perform-analytics-power-bi/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:29:00+00:00",
-      "durationMinutes": 67,
-      "skills": [
-        "dados"
-      ],
-      "score": 39.88973006918309,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-bizapps.row-level-security-power-bi",
-      "title": "Proteger o acesso a dados no Power BI",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/row-level-security-power-bi/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:35:00+00:00",
-      "durationMinutes": 39,
-      "skills": [
-        "dados"
-      ],
-      "score": 39.80310117553702,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.prepare-visualize-data-power-bi",
-      "title": "Preparar e visualizar dados com o Microsoft Power BI",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/prepare-visualize-data-power-bi/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-29T16:45:00+00:00",
-      "durationMinutes": 491,
-      "skills": [
-        "dados"
-      ],
-      "score": 39.792536638510704,
+      "score": 40.11974021063899,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1270,7 +1202,75 @@
       "skills": [
         "dados"
       ],
-      "score": 39.76504590437473,
+      "score": 39.89204354356673,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-bizapps.perform-analytics-power-bi",
+      "title": "Realizar análise no Power BI",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/perform-analytics-power-bi/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:29:00+00:00",
+      "durationMinutes": 67,
+      "skills": [
+        "dados"
+      ],
+      "score": 39.88790402398621,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.philanthropies.get-started-with-copilot",
+      "title": "Introdução ao Microsoft Copilot",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/get-started-with-copilot/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-29T01:45:00+00:00",
+      "durationMinutes": 31,
+      "skills": [
+        "estrategia"
+      ],
+      "score": 39.8610828653093,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-bizapps.row-level-security-power-bi",
+      "title": "Proteger o acesso a dados no Power BI",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/row-level-security-power-bi/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:35:00+00:00",
+      "durationMinutes": 39,
+      "skills": [
+        "dados"
+      ],
+      "score": 39.85725766156507,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.prepare-visualize-data-power-bi",
+      "title": "Preparar e visualizar dados com o Microsoft Power BI",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/prepare-visualize-data-power-bi/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-29T16:45:00+00:00",
+      "durationMinutes": 491,
+      "skills": [
+        "dados"
+      ],
+      "score": 39.8393398128705,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1287,7 +1287,7 @@
       "skills": [
         "dados"
       ],
-      "score": 39.72214273855748,
+      "score": 39.75523767654712,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1304,7 +1304,7 @@
       "skills": [
         "ia"
       ],
-      "score": 39.54815225312582,
+      "score": 39.547442519306436,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1316,46 +1316,12 @@
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-11-24T20:14:00+00:00",
+      "published": "2026-11-27T13:05:00+00:00",
       "durationMinutes": 30,
       "skills": [
         "estrategia"
       ],
-      "score": 39.50392404231729,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-bizapps.data-visualization-reports-power-bi",
-      "title": "Visualização de dados e relatórios no Power BI: workshop online",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/data-visualization-reports-power-bi/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:33:00+00:00",
-      "durationMinutes": 23,
-      "skills": [
-        "dados"
-      ],
-      "score": 39.428847567025436,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-bizapps.access-prepare-power-bi",
-      "title": "Acessar e preparar dados para o Power BI Desktop: workshop online",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/access-prepare-power-bi/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:40:00+00:00",
-      "durationMinutes": 50,
-      "skills": [
-        "dados"
-      ],
-      "score": 39.30785501527676,
+      "score": 39.509039979553926,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1373,25 +1339,41 @@
         "estrategia",
         "dados"
       ],
-      "score": 39.27944536952363,
+      "score": 39.326454206098376,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
-      "id": "mslearn:learn.wwl.work-with-data-python",
-      "title": "Trabalhar com dados no Python",
+      "id": "mslearn:learn-bizapps.data-visualization-reports-power-bi",
+      "title": "Visualização de dados e relatórios no Power BI: workshop online",
       "provider": "Microsoft Learn",
       "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/work-with-data-python/?WT.mc_id=api_CatalogApi",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/data-visualization-reports-power-bi/?WT.mc_id=api_CatalogApi",
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-10-28T22:50:00+00:00",
-      "durationMinutes": 48,
+      "published": "2026-10-27T21:33:00+00:00",
+      "durationMinutes": 23,
       "skills": [
-        "dados",
-        "programacao"
+        "dados"
       ],
-      "score": 39.13457481124195,
+      "score": 39.31554793708722,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-bizapps.access-prepare-power-bi",
+      "title": "Acessar e preparar dados para o Power BI Desktop: workshop online",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/access-prepare-power-bi/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:40:00+00:00",
+      "durationMinutes": 50,
+      "skills": [
+        "dados"
+      ],
+      "score": 39.30708689609744,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1408,7 +1390,7 @@
       "skills": [
         "dados"
       ],
-      "score": 39.05762085348688,
+      "score": 39.10537568171174,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1426,7 +1408,25 @@
         "estrategia",
         "dados"
       ],
-      "score": 39.05713884254,
+      "score": 39.08625368375888,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.work-with-data-python",
+      "title": "Trabalhar com dados no Python",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/work-with-data-python/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-28T22:50:00+00:00",
+      "durationMinutes": 48,
+      "skills": [
+        "dados",
+        "programacao"
+      ],
+      "score": 39.04299800707316,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1443,7 +1443,7 @@
       "skills": [
         "dados"
       ],
-      "score": 38.937098347993185,
+      "score": 38.9809081416242,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1461,24 +1461,7 @@
         "dados",
         "programacao"
       ],
-      "score": 38.6843402732611,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.write-first-python-code",
-      "title": "Escrever seu primeiro código de Python",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/write-first-python-code/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-28T23:55:00+00:00",
-      "durationMinutes": 39,
-      "skills": [
-        "programacao"
-      ],
-      "score": 38.54266840762708,
+      "score": 38.77949098686821,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1495,7 +1478,7 @@
       "skills": [
         "dados"
       ],
-      "score": 38.54191681049478,
+      "score": 38.57410654658465,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1512,24 +1495,7 @@
       "skills": [
         "ia"
       ],
-      "score": 38.50787871985247,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.fabric-prepare-semantic-layer",
-      "title": "Preparar modelos semânticos para IA em Power BI e Microsoft Fabric",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/fabric-prepare-semantic-layer/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-28T22:31:00+00:00",
-      "durationMinutes": 50,
-      "skills": [
-        "dados"
-      ],
-      "score": 38.43906557554058,
+      "score": 38.52091957457269,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1547,24 +1513,41 @@
         "estrategia",
         "dados"
       ],
-      "score": 38.3867710099941,
+      "score": 38.50973280745343,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
-      "id": "mslearn:learn.wwl.understand-azure-databricks-integrations",
-      "title": "Entender as integrações do Azure Databricks",
+      "id": "mslearn:learn.wwl.write-first-python-code",
+      "title": "Escrever seu primeiro código de Python",
       "provider": "Microsoft Learn",
       "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/understand-azure-databricks-integrations/?WT.mc_id=api_CatalogApi",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/write-first-python-code/?WT.mc_id=api_CatalogApi",
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
       "published": "2026-10-28T23:55:00+00:00",
-      "durationMinutes": 69,
+      "durationMinutes": 39,
+      "skills": [
+        "programacao"
+      ],
+      "score": 38.50354551701487,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.fabric-prepare-semantic-layer",
+      "title": "Preparar modelos semânticos para IA em Power BI e Microsoft Fabric",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/fabric-prepare-semantic-layer/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-28T22:31:00+00:00",
+      "durationMinutes": 50,
       "skills": [
         "dados"
       ],
-      "score": 38.194431459533384,
+      "score": 38.48288240260301,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1581,25 +1564,7 @@
       "skills": [
         "ia"
       ],
-      "score": 38.150339845363106,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.organize-data-with-collections-python",
-      "title": "Organizar dados com coleções",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/organize-data-with-collections-python/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-29T01:44:00+00:00",
-      "durationMinutes": 51,
-      "skills": [
-        "dados",
-        "programacao"
-      ],
-      "score": 37.8685826912986,
+      "score": 38.138818637875474,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1617,7 +1582,24 @@
         "estrategia",
         "dados"
       ],
-      "score": 37.807616631454906,
+      "score": 37.90973879880928,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.azure-data-fundamentals-explore-core-data-concepts",
+      "title": "Introdução aos conceitos de dados do Microsoft Azure Data core",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/azure-data-fundamentals-explore-core-data-concepts/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-11-04T16:30:00+00:00",
+      "durationMinutes": 57,
+      "skills": [
+        "dados"
+      ],
+      "score": 37.81799524173888,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1635,25 +1617,25 @@
         "dados",
         "ia"
       ],
-      "score": 37.783372839319206,
+      "score": 37.80096019776509,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
-      "id": "mslearn:learn-dynamics.work-with-data-management-in-dynamics-365-finance-ops",
-      "title": "Trabalhar com gerenciamento de dados em aplicativos de finanças e operações",
+      "id": "mslearn:learn.wwl.organize-data-with-collections-python",
+      "title": "Organizar dados com coleções",
       "provider": "Microsoft Learn",
       "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/work-data-management-finance-operations/?WT.mc_id=api_CatalogApi",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/organize-data-with-collections-python/?WT.mc_id=api_CatalogApi",
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-10-27T21:00:00+00:00",
-      "durationMinutes": 103,
+      "published": "2026-10-29T01:44:00+00:00",
+      "durationMinutes": 51,
       "skills": [
-        "financas",
-        "dados"
+        "dados",
+        "programacao"
       ],
-      "score": 37.762799883499866,
+      "score": 37.770227916273825,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1671,7 +1653,7 @@
         "estrategia",
         "dados"
       ],
-      "score": 37.750850263018236,
+      "score": 37.77014096446008,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1689,24 +1671,42 @@
         "estrategia",
         "dados"
       ],
-      "score": 37.739932866355865,
+      "score": 37.70023024800464,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
-      "id": "mslearn:learn.wwl.azure-data-fundamentals-explore-core-data-concepts",
-      "title": "Introdução aos conceitos de dados do Microsoft Azure Data core",
+      "id": "mslearn:learn.wwl.azure-data-fundamentals-explore-non-relational-data",
+      "title": "Introdução aos dados não relacionais do Microsoft Azure Data no Azure",
       "provider": "Microsoft Learn",
       "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/azure-data-fundamentals-explore-core-data-concepts/?WT.mc_id=api_CatalogApi",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/azure-data-fundamentals-explore-non-relational-data/?WT.mc_id=api_CatalogApi",
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-11-04T16:30:00+00:00",
-      "durationMinutes": 57,
+      "published": "2026-11-04T16:31:00+00:00",
+      "durationMinutes": 87,
       "skills": [
         "dados"
       ],
-      "score": 37.70572726198534,
+      "score": 37.695918813464374,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-dynamics.work-with-data-management-in-dynamics-365-finance-ops",
+      "title": "Trabalhar com gerenciamento de dados em aplicativos de finanças e operações",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/work-data-management-finance-operations/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:00:00+00:00",
+      "durationMinutes": 103,
+      "skills": [
+        "financas",
+        "dados"
+      ],
+      "score": 37.684025999544964,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1718,31 +1718,12 @@
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-10-29T00:14:00+00:00",
-      "durationMinutes": 70,
+      "published": "2026-12-04T11:51:00+00:00",
+      "durationMinutes": 72,
       "skills": [
-        "dados",
-        "ia"
-      ],
-      "score": 37.66713458254469,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-dynamics.prepare-data-migration-to-dynamics-365-finance-ops",
-      "title": "Preparar dados para migração para aplicativos de finanças e operações",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/prepare-data-migration-finance-operations/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:05:00+00:00",
-      "durationMinutes": 84,
-      "skills": [
-        "financas",
         "dados"
       ],
-      "score": 37.63694420284671,
+      "score": 37.66189773078409,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1760,7 +1741,42 @@
         "estrategia",
         "dados"
       ],
-      "score": 37.600870779600356,
+      "score": 37.65500513567683,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.azure-data-fundamentals-explore-relational-data",
+      "title": "Introdução aos dados relacionais do Microsoft Azure Data no Azure",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/azure-data-fundamentals-explore-relational-data/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-11-04T16:31:00+00:00",
+      "durationMinutes": 79,
+      "skills": [
+        "dados"
+      ],
+      "score": 37.61962821470421,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-dynamics.prepare-data-migration-to-dynamics-365-finance-ops",
+      "title": "Preparar dados para migração para aplicativos de finanças e operações",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/prepare-data-migration-finance-operations/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:05:00+00:00",
+      "durationMinutes": 84,
+      "skills": [
+        "financas",
+        "dados"
+      ],
+      "score": 37.562549150398105,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1778,59 +1794,24 @@
         "financas",
         "dados"
       ],
-      "score": 37.554064900285816,
+      "score": 37.48062403009761,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
-      "id": "mslearn:learn.wwl.azure-data-fundamentals-explore-non-relational-data",
-      "title": "Introdução aos dados não relacionais do Microsoft Azure Data no Azure",
+      "id": "mslearn:learn-wwl.explore-data-for-data-science-microsoft-fabric",
+      "title": "Explorar dados para ciência de dados com notebooks no Microsoft Fabric",
       "provider": "Microsoft Learn",
       "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/azure-data-fundamentals-explore-non-relational-data/?WT.mc_id=api_CatalogApi",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/explore-data-for-data-science-microsoft-fabric/?WT.mc_id=api_CatalogApi",
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-11-04T16:31:00+00:00",
+      "published": "2026-12-04T11:53:00+00:00",
       "durationMinutes": 87,
       "skills": [
         "dados"
       ],
-      "score": 37.495413157407405,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.azure-data-fundamentals-explore-relational-data",
-      "title": "Introdução aos dados relacionais do Microsoft Azure Data no Azure",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/azure-data-fundamentals-explore-relational-data/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-11-04T16:31:00+00:00",
-      "durationMinutes": 79,
-      "skills": [
-        "dados"
-      ],
-      "score": 37.48672772735682,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-dynamics.chart-accounts-dynamics-365-business-central",
-      "title": "Configurar o plano de contas no Dynamics 365 Business Central",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/chart-accounts-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:05:00+00:00",
-      "durationMinutes": 46,
-      "skills": [
-        "estrategia",
-        "financas"
-      ],
-      "score": 37.34462050432417,
+      "score": 37.47819234193035,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1848,7 +1829,42 @@
         "financas",
         "dados"
       ],
-      "score": 37.34363508863374,
+      "score": 37.45698500591108,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-dynamics.chart-accounts-dynamics-365-business-central",
+      "title": "Configurar o plano de contas no Dynamics 365 Business Central",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/chart-accounts-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:05:00+00:00",
+      "durationMinutes": 46,
+      "skills": [
+        "estrategia",
+        "financas"
+      ],
+      "score": 37.38978926656911,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.visualize-real-time-data-azure-stream-analytics-power-bi",
+      "title": "Visualizar dados em tempo real com o Azure Stream Analytics e o Power BI",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/visualize-real-time-data-azure-stream-analytics-power-bi/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-11-02T09:22:00+00:00",
+      "durationMinutes": 68,
+      "skills": [
+        "dados"
+      ],
+      "score": 37.36285592238226,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1866,24 +1882,24 @@
         "estrategia",
         "dados"
       ],
-      "score": 37.32220782004347,
+      "score": 37.349962849744415,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
-      "id": "mslearn:learn.wwl.visualize-real-time-data-azure-stream-analytics-power-bi",
-      "title": "Visualizar dados em tempo real com o Azure Stream Analytics e o Power BI",
+      "id": "mslearn:learn.wwl.azure-data-fundamentals-explore-data-warehouse-analytics",
+      "title": "Introdução à Análise de Dados do Microsoft Azure no Azure",
       "provider": "Microsoft Learn",
       "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/visualize-real-time-data-azure-stream-analytics-power-bi/?WT.mc_id=api_CatalogApi",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/azure-data-fundamentals-explore-data-warehouse-analytics/?WT.mc_id=api_CatalogApi",
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-11-02T09:22:00+00:00",
-      "durationMinutes": 68,
+      "published": "2026-11-04T16:30:00+00:00",
+      "durationMinutes": 128,
       "skills": [
         "dados"
       ],
-      "score": 37.288766432890824,
+      "score": 37.3459063953755,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1901,60 +1917,7 @@
         "estrategia",
         "ia"
       ],
-      "score": 37.25101010436806,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.azure-data-fundamentals-explore-data-warehouse-analytics",
-      "title": "Introdução à Análise de Dados do Microsoft Azure no Azure",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/azure-data-fundamentals-explore-data-warehouse-analytics/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-11-04T16:30:00+00:00",
-      "durationMinutes": 128,
-      "skills": [
-        "dados"
-      ],
-      "score": 37.23518712758827,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.set-up-business-central",
-      "title": "Configurar o Business Central",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/set-up-business-central/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-29T16:43:00+00:00",
-      "durationMinutes": 329,
-      "skills": [
-        "estrategia",
-        "dados"
-      ],
-      "score": 37.21109281365019,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.implement-testing-progressive-exposure-deployment",
-      "title": "Implementar testes A/B e a implantação por exposição progressiva",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/implement-test-progressive-exposure-deployment/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-28T22:41:00+00:00",
-      "durationMinutes": 14,
-      "skills": [
-        "estrategia",
-        "dados"
-      ],
-      "score": 37.16971596565368,
+      "score": 37.30692212743573,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1972,7 +1935,43 @@
         "estrategia",
         "dados"
       ],
-      "score": 37.101607453918824,
+      "score": 37.2377047246454,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.implement-testing-progressive-exposure-deployment",
+      "title": "Implementar testes A/B e a implantação por exposição progressiva",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/implement-test-progressive-exposure-deployment/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-12-04T11:18:00+00:00",
+      "durationMinutes": 14,
+      "skills": [
+        "estrategia",
+        "dados"
+      ],
+      "score": 37.234361498731914,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.set-up-business-central",
+      "title": "Configurar o Business Central",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/paths/set-up-business-central/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-29T16:43:00+00:00",
+      "durationMinutes": 329,
+      "skills": [
+        "estrategia",
+        "dados"
+      ],
+      "score": 37.17831701440561,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -1990,7 +1989,7 @@
         "dados",
         "programacao"
       ],
-      "score": 37.0388576102518,
+      "score": 37.10267658538232,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -2008,7 +2007,24 @@
         "financas",
         "dados"
       ],
-      "score": 36.85635113747371,
+      "score": 36.86464584469522,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.enforce-power-bi-model-security",
+      "title": "Impor a segurança do modelo do Power BI",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/enforce-power-bi-model-security/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-29T01:57:00+00:00",
+      "durationMinutes": 81,
+      "skills": [
+        "dados"
+      ],
+      "score": 36.819741936700304,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -2026,7 +2042,7 @@
         "estrategia",
         "financas"
       ],
-      "score": 36.814463030399,
+      "score": 36.81127770584105,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -2043,77 +2059,7 @@
       "skills": [
         "estrategia"
       ],
-      "score": 36.77254576463447,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-dynamics.migrate-data-dynamics-365-business-central",
-      "title": "Migrar dados para o Business Central",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/migrate-data-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:09:00+00:00",
-      "durationMinutes": 79,
-      "skills": [
-        "estrategia",
-        "dados"
-      ],
-      "score": 36.73169034675928,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.enforce-power-bi-model-security",
-      "title": "Impor a segurança do modelo do Power BI",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/enforce-power-bi-model-security/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-29T01:57:00+00:00",
-      "durationMinutes": 81,
-      "skills": [
-        "dados"
-      ],
-      "score": 36.71273672850983,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn-dynamics.general-journal-templates-dynamics-365-business-central",
-      "title": "Configurar modelos de diário geral no Dynamics 365 Business Central",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/general-journal-templates-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-27T21:01:00+00:00",
-      "durationMinutes": 29,
-      "skills": [
-        "estrategia",
-        "dados"
-      ],
-      "score": 36.69655415974819,
-      "verification": "official_catalog_metadata_not_licensed_for_embedding"
-    },
-    {
-      "id": "mslearn:learn.wwl.get-started-kusto-fabric",
-      "title": "Introdução à inteligência em tempo real no Microsoft Fabric",
-      "provider": "Microsoft Learn",
-      "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/get-started-kusto-fabric/?WT.mc_id=api_CatalogApi",
-      "embedUrl": null,
-      "playback": "external_only_no_embeddable_player_verified",
-      "languageHint": "pt-br",
-      "published": "2026-10-29T00:36:00+00:00",
-      "durationMinutes": 73,
-      "skills": [
-        "dados"
-      ],
-      "score": 36.67662512763444,
+      "score": 36.802361780019105,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -2131,7 +2077,7 @@
         "estrategia",
         "dados"
       ],
-      "score": 36.67639891236408,
+      "score": 36.78825299021429,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
@@ -2148,26 +2094,111 @@
       "skills": [
         "ia"
       ],
-      "score": 36.631517867454164,
+      "score": 36.7703816648666,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
     },
     {
-      "id": "mslearn:learn-dynamics.search-filter-sort-data-dynamics-365-business-central",
-      "title": "Pesquisar, filtrar, classificar e selecionar dados no Business Central",
+      "id": "mslearn:learn.wwl.get-started-kusto-fabric",
+      "title": "Introdução à inteligência em tempo real no Microsoft Fabric",
       "provider": "Microsoft Learn",
       "sourceType": "microsoft_learn_catalog_api",
-      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/search-filter-sort-data-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/get-started-kusto-fabric/?WT.mc_id=api_CatalogApi",
       "embedUrl": null,
       "playback": "external_only_no_embeddable_player_verified",
       "languageHint": "pt-br",
-      "published": "2026-10-27T21:23:00+00:00",
-      "durationMinutes": 41,
+      "published": "2026-10-29T00:36:00+00:00",
+      "durationMinutes": 73,
+      "skills": [
+        "dados"
+      ],
+      "score": 36.68339972823507,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-dynamics.migrate-data-dynamics-365-business-central",
+      "title": "Migrar dados para o Business Central",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/migrate-data-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:09:00+00:00",
+      "durationMinutes": 79,
       "skills": [
         "estrategia",
         "dados"
       ],
-      "score": 36.62635264424454,
+      "score": 36.67839076782552,
       "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn.wwl.cleanse-transform-load-data-into-unity-catalog",
+      "title": "Limpar, transformar e carregar dados no Catálogo do Unity",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/cleanse-transform-load-data-into-unity-catalog/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-29T16:50:00+00:00",
+      "durationMinutes": 102,
+      "skills": [
+        "estrategia",
+        "dados"
+      ],
+      "score": 36.673289177232704,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "mslearn:learn-dynamics.general-journal-templates-dynamics-365-business-central",
+      "title": "Configurar modelos de diário geral no Dynamics 365 Business Central",
+      "provider": "Microsoft Learn",
+      "sourceType": "microsoft_learn_catalog_api",
+      "sourceUrl": "https://learn.microsoft.com/pt-br/training/modules/general-journal-templates-dynamics-365-business-central/?WT.mc_id=api_CatalogApi",
+      "embedUrl": null,
+      "playback": "external_only_no_embeddable_player_verified",
+      "languageHint": "pt-br",
+      "published": "2026-10-27T21:01:00+00:00",
+      "durationMinutes": 29,
+      "skills": [
+        "estrategia",
+        "dados"
+      ],
+      "score": 36.66500520704542,
+      "verification": "official_catalog_metadata_not_licensed_for_embedding"
+    },
+    {
+      "id": "yt:5tigibIvyFo",
+      "videoId": "5tigibIvyFo",
+      "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+      "provider": "freeCodeCamp.org",
+      "sourceType": "youtube_official_channel_rss",
+      "sourceUrl": "https://www.youtube.com/watch?v=5tigibIvyFo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/5tigibIvyFo",
+      "languageHint": "en",
+      "published": "2026-12-03T13:42:36+00:00",
+      "skills": [
+        "ia"
+      ],
+      "score": 30,
+      "verification": "candidate_unverified_embed_and_licensing"
+    },
+    {
+      "id": "yt:DGDjlGCrHB0",
+      "videoId": "DGDjlGCrHB0",
+      "title": "Build iOS & Android Apps Using Parallel AI Agents",
+      "provider": "freeCodeCamp.org",
+      "sourceType": "youtube_official_channel_rss",
+      "sourceUrl": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/DGDjlGCrHB0",
+      "languageHint": "en",
+      "published": "2026-12-04T15:25:01+00:00",
+      "skills": [
+        "ia"
+      ],
+      "score": 30,
+      "verification": "candidate_unverified_embed_and_licensing"
     }
   ]
 }
